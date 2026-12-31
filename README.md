@@ -22,7 +22,7 @@ I build full-stack web projects with React, Next.js, Node.js, FastAPI and Postgr
 <h4>Interview Avatar AI</h4>
 <p>Hebrew interview coaching: session setup, device checks, a live LiveKit room with an AI coach, and a feedback report.</p>
 <p><sub>React · TypeScript · FastAPI · LiveKit · OpenAI</sub></p>
-<p><a href="https://interview-avatar-demo.vercel.app"><b>Scripted demo</b></a> · <a href="https://github.com/stato10/interviewAvatar">Code</a><br><sub>The demo follows a fixed script, without live AI.</sub></p>
+<p><a href="https://interview-avatar-demo.vercel.app"><b>Partial demo</b></a> · <a href="https://github.com/stato10/interviewAvatar">Code</a><br><sub>The full version needs live connections to OpenAI and LiveKit, so the public demo follows a fixed script and ends with sample feedback.</sub></p>
 </td>
 </tr>
 <tr>
@@ -34,11 +34,11 @@ I build full-stack web projects with React, Next.js, Node.js, FastAPI and Postgr
 <p><a href="https://stato10.github.io/kryo-landing/"><b>Live demo</b></a> · <a href="https://github.com/stato10/kryo-landing">Code</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/stato10/Solar-Intelligence-Platform"><img src="assets/solar.jpg" alt="Solar Intelligence Platform screenshot" width="100%"></a>
+<a href="https://solar-intelligence-demo.vercel.app/dashboard"><img src="assets/solar.jpg" alt="Solar Intelligence Platform screenshot" width="100%"></a>
 <h4>Solar Intelligence Platform</h4>
 <p>Solar forecasts, savings estimates and upgrade planning: a Next.js dashboard, a NestJS API and a FastAPI calculation engine.</p>
 <p><sub>Next.js · NestJS · FastAPI · PostgreSQL/Prisma · Docker</sub></p>
-<p><a href="https://github.com/stato10/Solar-Intelligence-Platform">Code</a></p>
+<p><a href="https://solar-intelligence-demo.vercel.app/dashboard"><b>Partial demo</b></a> · <a href="https://github.com/stato10/Solar-Intelligence-Platform">Code</a><br><sub>One sample site with test data, no sign-up. The full version connects to AI, weather and inverter services.</sub></p>
 </td>
 </tr>
 <tr>
