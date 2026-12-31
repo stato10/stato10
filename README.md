@@ -1,37 +1,77 @@
 ### Hi, I'm Avraham Stato 👋
 
-**Junior Software Engineer · Full Stack · AI & Systems Automation**
+**Junior Full Stack Developer**
 
-I build full-stack products, real-time AI tools and automation that run in production. I hold a Software Engineering diploma from Ort Singalovski College.
+I build full-stack web projects with React, Next.js, Node.js, FastAPI and PostgreSQL, and I bring production troubleshooting and automation experience from computerized government exam environments. Practical Software Engineer diploma, ORT Singalovski College.
 
-- 🏛️ **Software Engineer & Automation Developer · One Taldor** (2018–present)
-  - Set up computer labs for computerized exams and own the automation and management of the exam workstations, for international OECD assessments (PISA, TIMSS) and national exams of the Ministry of Education, the Ministry of Health and its Nursing Administration
-  - Build that automation in PowerShell, Python and SQL. Related project: [Windows Workstation Migration](https://github.com/stato10/windows-workstation-migration)
-  - Designed and built an exam scanning and management system with OCR and Google Document AI, now used in production
-- 🤖 Real-time voice and vision AI with LiveKit, OpenAI and FastAPI
-- ☀️ Full-stack SaaS with Next.js, NestJS, FastAPI and PostgreSQL, from multi-tenant security to CI
-- 🌐 Interactive 3D on the web with three.js, GLSL and Blender
-
-[**Portfolio →**](https://stato10.github.io/portfolio/)
-
----
+[**Portfolio**](https://stato10.github.io/portfolio/) · [**LinkedIn**](https://www.linkedin.com/in/avrahamstato/)
 
 ### ⭐ Featured projects
 
-| Project | What it is | Stack | Links |
-|---|---|---|---|
-| **Merkaz CRM** | Multi-tenant Hebrew CRM for sales and service: Postgres row-level security, REST API, signed webhooks, a Claude agent and an MCP server, 63 tests and CI | Next.js · TypeScript · PostgreSQL · Claude API | [Live](https://merkaz-crm-omega.vercel.app) · [Code](https://github.com/stato10/merkaz-crm) |
-| **Interview Avatar Coach** | AI interview coaching with real-time voice, vision and an avatar | FastAPI · LiveKit · GPT-4o · React · TypeScript | [Code](https://github.com/stato10/interviewAvatar) |
-| **Local AI Assistant** | Private Hebrew chat that runs open LLMs fully on a laptop GPU, with model switching and a calculator tool | Python · FastAPI · Ollama · Qwen 3.5 | [Code](https://github.com/stato10/private-ai-assistant) |
-| **Solar Intelligence Platform** | Monorepo for solar forecasts, risk scoring and ROI estimates from real weather and geo providers | Next.js · NestJS · FastAPI · PostgreSQL/Prisma · Docker | [Code](https://github.com/stato10/Solar-Intelligence-Platform) |
-| **KRYO** | A cinematic, scroll-driven 3D landing page with Blender-built models | three.js · GLSL · GSAP · Blender | [Live](https://stato10.github.io/kryo-landing/) · [Code](https://github.com/stato10/kryo-landing) |
-| **STATO OS** | My portfolio, built as a desktop operating system in the browser | React · Vite · Tailwind · GSAP | [Live](https://stato10.github.io/portfolio/) · [Code](https://github.com/stato10/portfolio) |
-| **SetPace** | A gym machine guide and hands-free workouts for Meta Ray-Ban Display | JavaScript · PWA | [Live](https://stato10.github.io/fitnessMeta/) · [Code](https://github.com/stato10/fitnessMeta) |
-| **Windows Workstation Migration** | Resumable PowerShell workflow for an AD migration and Windows 11 upgrade across 40 workstations | PowerShell · Active Directory | [Code](https://github.com/stato10/windows-workstation-migration) |
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://merkaz-crm-omega.vercel.app"><img src="assets/merkaz-crm.jpg" alt="Merkaz CRM screenshot" width="100%"></a>
+<h4>Merkaz CRM</h4>
+<p>Multi-tenant Hebrew CRM for sales and service, with Postgres row-level security, a REST API, signed webhooks, a Claude agent and an MCP server. 82 unit and integration tests run in CI.</p>
+<p><sub>Next.js · TypeScript · PostgreSQL · Claude API</sub></p>
+<p><a href="https://merkaz-crm-omega.vercel.app"><b>Live demo</b></a> · <a href="https://github.com/stato10/merkaz-crm">Code</a><br><sub>Click "כניסה לחשבון ההדגמה" to enter the demo account, no sign-up needed.</sub></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://interview-avatar-demo.vercel.app"><img src="assets/interview-avatar.jpg" alt="Interview Avatar AI screenshot" width="100%"></a>
+<h4>Interview Avatar AI</h4>
+<p>Hebrew interview coaching: session setup, device checks, a live LiveKit room with an AI coach, and a feedback report.</p>
+<p><sub>React · TypeScript · FastAPI · LiveKit · OpenAI</sub></p>
+<p><a href="https://interview-avatar-demo.vercel.app"><b>Scripted demo</b></a> · <a href="https://github.com/stato10/interviewAvatar">Code</a><br><sub>The demo follows a fixed script, without live AI.</sub></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://stato10.github.io/kryo-landing/"><img src="assets/kryo.jpg" alt="KRYO screenshot" width="100%"></a>
+<h4>KRYO</h4>
+<p>A cinematic, scroll-driven 3D landing page with custom shaders and Blender-built models.</p>
+<p><sub>three.js · GLSL · GSAP · Blender</sub></p>
+<p><a href="https://stato10.github.io/kryo-landing/"><b>Live demo</b></a> · <a href="https://github.com/stato10/kryo-landing">Code</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/stato10/Solar-Intelligence-Platform"><img src="assets/solar.jpg" alt="Solar Intelligence Platform screenshot" width="100%"></a>
+<h4>Solar Intelligence Platform</h4>
+<p>Solar forecasts, savings estimates and upgrade planning: a Next.js dashboard, a NestJS API and a FastAPI calculation engine.</p>
+<p><sub>Next.js · NestJS · FastAPI · PostgreSQL/Prisma · Docker</sub></p>
+<p><a href="https://github.com/stato10/Solar-Intelligence-Platform">Code</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/stato10/private-ai-assistant"><img src="assets/local-ai.jpg" alt="Local AI Assistant screenshot" width="100%"></a>
+<h4>Local AI Assistant</h4>
+<p>Private Hebrew chat that runs open LLMs fully on a laptop GPU, with model switching and a calculator tool.</p>
+<p><sub>Python · FastAPI · Ollama</sub></p>
+<p><a href="https://github.com/stato10/private-ai-assistant">Code</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://stato10.github.io/portfolio/"><img src="assets/stato-os.jpg" alt="STATO OS screenshot" width="100%"></a>
+<h4>STATO OS</h4>
+<p>My portfolio, built as a desktop operating system in the browser.</p>
+<p><sub>React · Vite · Tailwind · GSAP</sub></p>
+<p><a href="https://stato10.github.io/portfolio/"><b>Open it live</b></a> · <a href="https://github.com/stato10/portfolio">Code</a></p>
+</td>
+</tr>
+</table>
+
+### 💼 Experience
+
+**IT Infrastructure & Automation · One Taldor** (2018–present)
+
+- Automate workstation configuration and troubleshooting for computerized exam environments with Python, PowerShell, Bash and SQL
+- Deploy and support production exam systems for government programs, and diagnose workstation, network and platform issues during exams
+- Related project: [Windows Workstation Migration](https://github.com/stato10/windows-workstation-migration), a resumable PowerShell workflow for an Active Directory migration and Windows 11 upgrade across 40 workstations
 
 <details>
 <summary><b>More work</b></summary>
 
+- **[WhatsApp AI Agent](https://github.com/stato10/whatsapp-ai-agent)**: an AI receptionist for small businesses that answers from a knowledge base, books appointments and hands off to a human (n8n, OpenAI, PostgreSQL, Docker)
+- **[SetPace](https://stato10.github.io/fitnessMeta/)**: a gym machine guide and hands-free workouts for Meta Ray-Ban Display ([code](https://github.com/stato10/fitnessMeta))
 - **[Shadow Agent](https://stato10.github.io/DrhoneGame/)**: a spy and drone-rescue game with motion steering for smart glasses
 - **[Jones Automation Exercise](https://github.com/stato10/jones-automation-exercise)**: end-to-end Playwright tests and a QA review
 - **[Perfect Dress](https://stato10.github.io/PerfectDress/)**: fashion site in React, Framer Motion and GSAP
