@@ -27,21 +27,12 @@ I build full-stack web projects with React, Next.js, Node.js, FastAPI and Postgr
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://stato10.github.io/kryo-landing/"><img src="assets/kryo.jpg" alt="KRYO screenshot" width="100%"></a>
-<h4>KRYO</h4>
-<p>A cinematic, scroll-driven 3D landing page with custom shaders and Blender-built models.</p>
-<p><sub>three.js · GLSL · GSAP · Blender</sub></p>
-<p><a href="https://stato10.github.io/kryo-landing/"><b>Live demo</b></a> · <a href="https://github.com/stato10/kryo-landing">Code</a></p>
-</td>
-<td width="50%" valign="top">
 <a href="https://solar-intelligence-demo.vercel.app/dashboard"><img src="assets/solar.jpg" alt="Solar Intelligence Platform screenshot" width="100%"></a>
 <h4>Solar Intelligence Platform</h4>
 <p>Solar forecasts, savings estimates and upgrade planning: a Next.js dashboard, a NestJS API and a FastAPI calculation engine.</p>
 <p><sub>Next.js · NestJS · FastAPI · PostgreSQL/Prisma · Docker</sub></p>
 <p><a href="https://solar-intelligence-demo.vercel.app/dashboard"><b>Partial demo</b></a> · <a href="https://github.com/stato10/Solar-Intelligence-Platform">Code</a><br><sub>One sample site with test data, no sign-up. The full version connects to AI, weather and inverter services.</sub></p>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/stato10/private-ai-assistant"><img src="assets/local-ai.jpg" alt="Local AI Assistant screenshot" width="100%"></a>
 <h4>Local AI Assistant</h4>
@@ -49,6 +40,8 @@ I build full-stack web projects with React, Next.js, Node.js, FastAPI and Postgr
 <p><sub>Python · FastAPI · Ollama</sub></p>
 <p><a href="https://github.com/stato10/private-ai-assistant">Code</a></p>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://stato10.github.io/portfolio/"><img src="assets/stato-os.jpg" alt="STATO OS screenshot" width="100%"></a>
 <h4>STATO OS</h4>
